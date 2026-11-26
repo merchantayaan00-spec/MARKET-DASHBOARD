@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-25T21:51:33Z",
+ "updated": "2026-11-26T21:45:18Z",
  "quotes": {
   "^GSPC": {
    "symbol": "^GSPC",
@@ -16,7 +16,7 @@
     7182.7798
    ],
    "stale": false,
-   "fetched_at": "2026-11-25T21:51:21Z"
+   "fetched_at": "2026-11-26T21:45:06Z"
   },
   "^DJI": {
    "symbol": "^DJI",
@@ -33,7 +33,7 @@
     50182.9492
    ],
    "stale": false,
-   "fetched_at": "2026-11-25T21:51:21Z"
+   "fetched_at": "2026-11-26T21:45:07Z"
   },
   "XLC": {
    "symbol": "XLC",
@@ -50,7 +50,7 @@
     105.38
    ],
    "stale": false,
-   "fetched_at": "2026-11-25T21:51:22Z"
+   "fetched_at": "2026-11-26T21:45:07Z"
   },
   "XLY": {
    "symbol": "XLY",
@@ -67,7 +67,7 @@
     117.49
    ],
    "stale": false,
-   "fetched_at": "2026-11-25T21:51:22Z"
+   "fetched_at": "2026-11-26T21:45:08Z"
   },
   "XLP": {
    "symbol": "XLP",
@@ -84,7 +84,7 @@
     92.3
    ],
    "stale": false,
-   "fetched_at": "2026-11-25T21:51:23Z"
+   "fetched_at": "2026-11-26T21:45:08Z"
   },
   "XLE": {
    "symbol": "XLE",
@@ -101,7 +101,7 @@
     60.9
    ],
    "stale": false,
-   "fetched_at": "2026-11-25T21:51:23Z"
+   "fetched_at": "2026-11-26T21:45:08Z"
   },
   "XLF": {
    "symbol": "XLF",
@@ -118,7 +118,7 @@
     56.51
    ],
    "stale": false,
-   "fetched_at": "2026-11-25T21:51:24Z"
+   "fetched_at": "2026-11-26T21:45:09Z"
   },
   "XLV": {
    "symbol": "XLV",
@@ -135,7 +135,7 @@
     183.68
    ],
    "stale": false,
-   "fetched_at": "2026-11-25T21:51:24Z"
+   "fetched_at": "2026-11-26T21:45:09Z"
   },
   "XLI": {
    "symbol": "XLI",
@@ -152,7 +152,7 @@
     162.95
    ],
    "stale": false,
-   "fetched_at": "2026-11-25T21:51:25Z"
+   "fetched_at": "2026-11-26T21:45:09Z"
   },
   "XLB": {
    "symbol": "XLB",
@@ -169,7 +169,7 @@
     51.21
    ],
    "stale": false,
-   "fetched_at": "2026-11-25T21:51:25Z"
+   "fetched_at": "2026-11-26T21:45:10Z"
   },
   "XLRE": {
    "symbol": "XLRE",
@@ -186,7 +186,7 @@
     43.86
    ],
    "stale": false,
-   "fetched_at": "2026-11-25T21:51:26Z"
+   "fetched_at": "2026-11-26T21:45:10Z"
   },
   "XLK": {
    "symbol": "XLK",
@@ -203,7 +203,7 @@
     155.79
    ],
    "stale": false,
-   "fetched_at": "2026-11-25T21:51:26Z"
+   "fetched_at": "2026-11-26T21:45:11Z"
   },
   "XLU": {
    "symbol": "XLU",
@@ -220,41 +220,41 @@
     43.61
    ],
    "stale": false,
-   "fetched_at": "2026-11-25T21:51:26Z"
+   "fetched_at": "2026-11-26T21:45:11Z"
   },
   "^VIX": {
    "symbol": "^VIX",
    "name": "CBOE Volatility Index",
-   "price": 28.29,
-   "prev_close": 26.36,
-   "change_pct": 7.322,
-   "as_of": "2026-11-25",
+   "price": 26.8,
+   "prev_close": 28.29,
+   "change_pct": -5.267,
+   "as_of": "2026-11-26",
    "spark": [
-    28.44,
     35.89,
     26.62,
     26.36,
-    28.29
+    28.29,
+    26.8
    ],
    "stale": false,
-   "fetched_at": "2026-11-25T21:51:27Z"
+   "fetched_at": "2026-11-26T21:45:11Z"
   },
   "GC=F": {
    "symbol": "GC=F",
    "name": "Gold Dec 26",
-   "price": 3602.8999,
-   "prev_close": 3561.8999,
-   "change_pct": 1.151,
-   "as_of": "2026-11-25",
+   "price": 3593.3999,
+   "prev_close": 3535.8,
+   "change_pct": 1.629,
+   "as_of": "2026-11-26",
    "spark": [
-    3685.5,
     3515.3999,
     3651.3999,
     3561.8999,
-    3602.8999
+    3535.8,
+    3593.3999
    ],
    "stale": false,
-   "fetched_at": "2026-11-25T21:51:27Z"
+   "fetched_at": "2026-11-26T21:45:12Z"
   },
   "XRT": {
    "symbol": "XRT",
@@ -271,7 +271,7 @@
     89.66
    ],
    "stale": false,
-   "fetched_at": "2026-11-25T21:51:28Z"
+   "fetched_at": "2026-11-26T21:45:12Z"
   }
  },
  "ratio": {
@@ -281,7 +281,7 @@
   "month_change_pct": -2.01,
   "mood": "Defensive",
   "stale": false,
-  "fetched_at": "2026-11-25T21:51:28Z"
+  "fetched_at": "2026-11-26T21:45:12Z"
  },
  "fred": {
   "DGS2": {
@@ -299,7 +299,7 @@
     4.63
    ],
    "stale": false,
-   "fetched_at": "2026-11-25T21:51:29Z"
+   "fetched_at": "2026-11-26T21:45:13Z"
   },
   "DGS10": {
    "series": "DGS10",
@@ -316,7 +316,7 @@
     4.91
    ],
    "stale": false,
-   "fetched_at": "2026-11-25T21:51:29Z"
+   "fetched_at": "2026-11-26T21:45:13Z"
   },
   "DFF": {
    "series": "DFF",
@@ -333,7 +333,7 @@
     3.88
    ],
    "stale": false,
-   "fetched_at": "2026-11-25T21:51:29Z"
+   "fetched_at": "2026-11-26T21:45:13Z"
   },
   "MORTGAGE30US": {
    "series": "MORTGAGE30US",
@@ -350,7 +350,7 @@
     7.21
    ],
    "stale": false,
-   "fetched_at": "2026-11-25T21:51:30Z"
+   "fetched_at": "2026-11-26T21:45:14Z"
   },
   "UMCSENT": {
    "series": "UMCSENT",
@@ -367,7 +367,7 @@
     48.0
    ],
    "stale": false,
-   "fetched_at": "2026-11-25T21:51:31Z"
+   "fetched_at": "2026-11-26T21:45:15Z"
   },
   "RSAFS": {
    "series": "RSAFS",
@@ -386,7 +386,7 @@
    "mom_pct": 0.21,
    "prior_mom_pct": 0.83,
    "stale": false,
-   "fetched_at": "2026-11-25T21:51:31Z"
+   "fetched_at": "2026-11-26T21:45:16Z"
   },
   "UNRATE": {
    "series": "UNRATE",
@@ -403,7 +403,7 @@
     4.1
    ],
    "stale": false,
-   "fetched_at": "2026-11-25T21:51:32Z"
+   "fetched_at": "2026-11-26T21:45:16Z"
   },
   "PSAVERT": {
    "series": "PSAVERT",
@@ -420,7 +420,7 @@
     4.1
    ],
    "stale": false,
-   "fetched_at": "2026-11-25T21:51:32Z"
+   "fetched_at": "2026-11-26T21:45:17Z"
   },
   "GASREGW": {
    "series": "GASREGW",
@@ -437,7 +437,7 @@
     3.642
    ],
    "stale": false,
-   "fetched_at": "2026-11-25T21:51:33Z"
+   "fetched_at": "2026-11-26T21:45:17Z"
   },
   "DRCCLACBS": {
    "series": "DRCCLACBS",
@@ -454,7 +454,7 @@
     2.85
    ],
    "stale": false,
-   "fetched_at": "2026-11-25T21:51:33Z"
+   "fetched_at": "2026-11-26T21:45:18Z"
   }
  }
 }
