@@ -1,66 +1,66 @@
 {
- "updated": "2026-11-26T21:45:22Z",
+ "updated": "2026-11-27T21:29:27Z",
  "headlines": {
   "source": "WSJ / MarketWatch RSS",
   "items": [
    {
-    "title": "U.S. Stock Futures Higher as AI Trade Steadies for Thanksgiving Break",
-    "link": "https://www.wsj.com/finance/stocks/u-s-stock-futures-higher-as-ai-trade-steadies-for-thanksgiving-break-8f712d82?mod=rss_markets_main",
-    "published": "2026-11-26T13:01:00Z",
+    "title": "Tech Stocks Jump as Investors Take a Break From AI Jitters",
+    "link": "https://www.wsj.com/finance/stocks/stocks-poised-to-end-week-strong-as-investors-take-break-from-ai-jitters-ce6b2846?mod=rss_markets_main",
+    "published": "2026-11-27T21:16:00Z",
     "source": "WSJ"
    },
    {
-    "title": "Lilly, Novo Supplier Bachem Hit by Share Drop After Growth Plans Disappoint",
-    "link": "https://www.wsj.com/business/earnings/lilly-novo-supplier-bachem-hit-by-share-drop-after-growth-plans-disappoint-d3bcf6fa?mod=rss_markets_main",
-    "published": "2026-11-26T10:55:00Z",
+    "title": "Treasury Yields Gain As U.S. Equities Rally",
+    "link": "https://www.wsj.com/finance/investing/short-term-jgb-yields-rise-on-elevated-tokyo-inflation-data-713a900b?mod=rss_markets_main",
+    "published": "2026-11-27T21:10:00Z",
     "source": "WSJ"
    },
    {
-    "title": "Asian Stocks Rise as Investors Shrug Off U.S. Tariff Plan",
-    "link": "https://www.wsj.com/finance/asian-stocks-rise-as-investors-shrug-off-u-s-tariff-plan-f8daa85b?mod=rss_markets_main",
-    "published": "2026-11-26T05:22:00Z",
+    "title": "Private-Equity Firms Have a Surprising New Source for Debt: the Nordic Bond Market",
+    "link": "https://www.wsj.com/finance/investing/private-equity-firms-have-a-surprising-new-source-for-debt-the-nordic-bond-market-24163a71?mod=rss_markets_main",
+    "published": "2026-11-27T15:30:00Z",
     "source": "WSJ"
    },
    {
-    "title": "U.S. Stocks Mixed as Nvidia, AI Rout Continues",
-    "link": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-as-nvidia-ai-rout-continues-35d59863?mod=rss_markets_main",
-    "published": "2026-11-25T22:21:00Z",
+    "title": "Stock Futures Jump as AI Trade Set for Rebound",
+    "link": "https://www.wsj.com/finance/stocks/stock-futures-jump-as-ai-trade-set-for-rebound-98318fc0?mod=rss_markets_main",
+    "published": "2026-11-27T13:46:00Z",
     "source": "WSJ"
    },
    {
-    "title": "Wall Street Can’t Seem to Find Its Footing in the Chaos of the New AI Trade",
-    "link": "https://www.wsj.com/finance/stocks/wall-street-cant-seem-to-find-its-footing-in-the-chaos-of-the-new-ai-trade-b64564e0?mod=rss_markets_main",
-    "published": "2026-11-25T21:48:00Z",
+    "title": "Swiss Bourse to Launch IPO Academy in Bid to Encourage European Listings",
+    "link": "https://www.wsj.com/finance/swiss-bourse-to-launch-ipo-academy-in-bid-to-encourage-european-listings-d98da166?mod=rss_markets_main",
+    "published": "2026-11-27T13:03:00Z",
     "source": "WSJ"
    }
   ],
   "stale": false,
-  "fetched_at": "2026-11-26T21:45:22Z"
+  "fetched_at": "2026-11-27T21:29:27Z"
  },
  "deals": {
   "mccormick-unilever-foods": {
    "items": [
     {
-     "title": "Will McCormick (MKC) Spin Off Colman’s To Win UK Merger Approval?",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaHcyYl9GR1h0cU9VSEM1dUpNc3FYY0NEQURoRG1VTzhDcHZUS1JXcHcza1FnY19NZE1oaVJGZldwZlBHRlh5d1lhRFVqN3hfUGRxM1pscTc2SnROOG5mOU45Q3o0ZnVpdlktbFhGU0lqTG94VWl2UVdWVnM5LVhVcjhpZmQ?oc=5",
-     "published": "2026-11-26T20:08:20Z",
-     "source": "Yahoo Finance UK"
+     "title": "Is McCormick (MKC) Closer To Closing Its $65 Billion Food Deal?",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOHNuVWhaei14UU9BYTB2bm1zVWF2WDhFRkVoRS1HSU0xdHhzTFZIZ3JxbjBsVUYzcFBWTUxCa2thcXMzWDlSekVDN3hFZkFTTXcyaGY5aG9zZUFBaDhnakxDc21VVkhvTXhxYVdJZ3ZzQ09FV3ZGRHhYdWdabWszX2NxRFRhS2pLcjE3NzFpbFc3VjR1MWlueEpOUnctT0FYNUJ6UDJ5U1BRZEJfYlFEbk52SjVkdjJVZWpTWkUtQmhmT2M4Qm5oNmo5V2JlMGoyeEFV0gHYAUFVX3lxTE02T1hBX0hrNzlnV0hiNndwNU9UekkzSHpfTXkycG5PWkJXV3dKbHEyZE9LdFRkZUxfOHVqSW5DQ2p6S1RBN3lyaGpMZGpwR09qUHROamNYMkphX0tLeTR2RnA4WnVwNWJHLTM0SHBDM0FpWWIwbXFvY3Y3dFVFTnNOdnNUT0FURE1SYlFuM0ZYcjJ2U0dzWjlpMnRueGw5anQ2WTRCZG5KVnVzSHhibkpiOERDVWlHYVB1QkN2TzBlUFZCRE10MEFvV0lxYXZ1WWdDQ3cyWWZRSg?oc=5",
+     "published": "2026-11-27T15:14:44Z",
+     "source": "Simply Wall St"
+    },
+    {
+     "title": "McCormick offers to sell Colman’s in bid to secure Unilever merger approval",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT0k2M0JLWHZ3NUNwbEFmcWl2RjNiaWh1V0d2SjVsZ0taaUhlUkxfclBpVWk3VVpBSDM3eWx6Y3U1Z19JazNNR1kzbGd6ZTlmMU1QMHFqNG41bFBRVFNNWWJYS1NySGwyc3h5X2txQVZFU0FNYnlxZF95WlZ5a19FOWVqcl94bW5UNDNPSVVMQzFKX1RsSlU2cTRfZWNMeFFjTFlTYVc5dkljcmc1SzJIeVRwX0ZzOXZCSXlF?oc=5",
+     "published": "2026-11-26T05:06:33Z",
+     "source": "Grocery Gazette"
     },
     {
      "title": "Unilever Nigeria Announces Proposed Transfer of Foods Business",
      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMHppLVlodUpONXNOVnQ4dXJKTzNNNlRBNmNfUUhMdG56VFdBZnBZcWVVZWFibzhOVzdVS2VXbndrb1JVamhULWFoUWdYVmgtNU9kWnJpMTE0R0t6NlBzSC14TGF6UGxkWGVzWm8zWTkwamVCdUctc3hQOWhsY3ZtMFNkRkJYRHQzcXFlMDdKdGcxel9rQzZTZzF5bloyZjFqWjdlcg?oc=5",
      "published": "2026-11-25T23:51:21Z",
      "source": "THISDAYLIVE"
-    },
-    {
-     "title": "Colman's sale could resolve concerns over Unilever-McCormick food deal, says watchdog",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeHdMaEZKeWdCVFZBNmFiZGdDLWszRE5DYVQ2UXhDSmpON0wzVm1ENUFqR09VcWFtcjhNSkduWl9RVmJ6Q0szNkg0Tkl4VWpRemxOb3ZLTFNCQkZUdTZTamV0MFlNU0U3c1R5dzZLUEpmN2pXMHplNnYzVkNMMEc4Ynk3b2taWHc3cTZhUE1Md1FFQUdIcFRSMkp1VDg5U2FYbW5aZllPM0VBT25MdTBqUFlwXzZEMnp3VXZyelJvZVA3V01veXRJanZoT1NtakkwTS13?oc=5",
-     "published": "2026-11-25T20:57:08Z",
-     "source": "Reuters"
     }
    ],
    "stale": false,
-   "fetched_at": "2026-11-26T21:45:22Z"
+   "fetched_at": "2026-11-27T21:29:27Z"
   },
   "bain-gong-cha": {
    "items": [
@@ -84,7 +84,7 @@
     }
    ],
    "stale": false,
-   "fetched_at": "2026-11-26T21:45:23Z"
+   "fetched_at": "2026-11-27T21:29:28Z"
   }
  }
 }

@@ -1,329 +1,329 @@
 {
- "updated": "2026-11-26T21:45:18Z",
+ "updated": "2026-11-27T21:29:21Z",
  "quotes": {
   "^GSPC": {
    "symbol": "^GSPC",
    "name": "S&P 500",
-   "price": 7182.7798,
-   "prev_close": 7201.0898,
-   "change_pct": -0.254,
-   "as_of": "2026-11-25",
+   "price": 7297.4902,
+   "prev_close": 7182.7798,
+   "change_pct": 1.597,
+   "as_of": "2026-11-27",
    "spark": [
-    7175.8301,
     6910.3901,
     7237.1699,
     7201.0898,
-    7182.7798
+    7182.7798,
+    7297.4902
    ],
    "stale": false,
-   "fetched_at": "2026-11-26T21:45:06Z"
+   "fetched_at": "2026-11-27T21:29:06Z"
   },
   "^DJI": {
    "symbol": "^DJI",
    "name": "Dow Jones Industrial Average",
-   "price": 50182.9492,
-   "prev_close": 50018.6992,
-   "change_pct": 0.328,
-   "as_of": "2026-11-25",
+   "price": 50774.9414,
+   "prev_close": 50182.9492,
+   "change_pct": 1.18,
+   "as_of": "2026-11-27",
    "spark": [
-    49097.0586,
     48147.3281,
     49595.3086,
     50018.6992,
-    50182.9492
+    50182.9492,
+    50774.9414
    ],
    "stale": false,
-   "fetched_at": "2026-11-26T21:45:07Z"
+   "fetched_at": "2026-11-27T21:29:07Z"
   },
   "XLC": {
    "symbol": "XLC",
    "name": "State Street Communication Serv",
-   "price": 105.38,
-   "prev_close": 104.45,
-   "change_pct": 0.89,
-   "as_of": "2026-11-25",
+   "price": 107.48,
+   "prev_close": 105.38,
+   "change_pct": 1.993,
+   "as_of": "2026-11-27",
    "spark": [
-    102.76,
     100.03,
     103.6,
     104.45,
-    105.38
+    105.38,
+    107.48
    ],
    "stale": false,
-   "fetched_at": "2026-11-26T21:45:07Z"
+   "fetched_at": "2026-11-27T21:29:07Z"
   },
   "XLY": {
    "symbol": "XLY",
    "name": "State Street Consumer Discretio",
-   "price": 117.49,
-   "prev_close": 117.72,
-   "change_pct": -0.195,
-   "as_of": "2026-11-25",
+   "price": 119.97,
+   "prev_close": 117.49,
+   "change_pct": 2.111,
+   "as_of": "2026-11-27",
    "spark": [
-    115.88,
     112.46,
     116.93,
     117.72,
-    117.49
+    117.49,
+    119.97
    ],
    "stale": false,
-   "fetched_at": "2026-11-26T21:45:08Z"
+   "fetched_at": "2026-11-27T21:29:07Z"
   },
   "XLP": {
    "symbol": "XLP",
    "name": "State Street Consumer Staples S",
-   "price": 92.3,
-   "prev_close": 91.88,
-   "change_pct": 0.457,
-   "as_of": "2026-11-25",
+   "price": 92.68,
+   "prev_close": 92.3,
+   "change_pct": 0.412,
+   "as_of": "2026-11-27",
    "spark": [
-    89.86,
     90.46,
     90.38,
     91.88,
-    92.3
+    92.3,
+    92.68
    ],
    "stale": false,
-   "fetched_at": "2026-11-26T21:45:08Z"
+   "fetched_at": "2026-11-27T21:29:08Z"
   },
   "XLE": {
    "symbol": "XLE",
    "name": "State Street Energy Select Sect",
-   "price": 60.9,
-   "prev_close": 60.45,
-   "change_pct": 0.744,
-   "as_of": "2026-11-25",
+   "price": 61.67,
+   "prev_close": 60.9,
+   "change_pct": 1.264,
+   "as_of": "2026-11-27",
    "spark": [
-    60.89,
     60.51,
     59.87,
     60.45,
-    60.9
+    60.9,
+    61.67
    ],
    "stale": false,
-   "fetched_at": "2026-11-26T21:45:08Z"
+   "fetched_at": "2026-11-27T21:29:08Z"
   },
   "XLF": {
    "symbol": "XLF",
    "name": "State Street Financial Select S",
-   "price": 56.51,
-   "prev_close": 56.11,
-   "change_pct": 0.713,
-   "as_of": "2026-11-25",
+   "price": 57.16,
+   "prev_close": 56.51,
+   "change_pct": 1.15,
+   "as_of": "2026-11-27",
    "spark": [
-    55.58,
     54.57,
     55.65,
     56.11,
-    56.51
+    56.51,
+    57.16
    ],
    "stale": false,
-   "fetched_at": "2026-11-26T21:45:09Z"
+   "fetched_at": "2026-11-27T21:29:09Z"
   },
   "XLV": {
    "symbol": "XLV",
    "name": "State Street Health Care Select",
-   "price": 183.68,
-   "prev_close": 184.72,
-   "change_pct": -0.563,
-   "as_of": "2026-11-25",
+   "price": 184.2,
+   "prev_close": 183.68,
+   "change_pct": 0.283,
+   "as_of": "2026-11-27",
    "spark": [
-    177.46,
     177.24,
     179.42,
     184.72,
-    183.68
+    183.68,
+    184.2
    ],
    "stale": false,
-   "fetched_at": "2026-11-26T21:45:09Z"
+   "fetched_at": "2026-11-27T21:29:09Z"
   },
   "XLI": {
    "symbol": "XLI",
    "name": "State Street Industrial Select ",
-   "price": 162.95,
-   "prev_close": 161.61,
-   "change_pct": 0.829,
-   "as_of": "2026-11-25",
+   "price": 165.56,
+   "prev_close": 162.95,
+   "change_pct": 1.602,
+   "as_of": "2026-11-27",
    "spark": [
-    161.36,
     156.37,
     162.47,
     161.61,
-    162.95
+    162.95,
+    165.56
    ],
    "stale": false,
-   "fetched_at": "2026-11-26T21:45:09Z"
+   "fetched_at": "2026-11-27T21:29:09Z"
   },
   "XLB": {
    "symbol": "XLB",
    "name": "State Street Materials Select S",
-   "price": 51.21,
-   "prev_close": 50.17,
-   "change_pct": 2.073,
-   "as_of": "2026-11-25",
+   "price": 52.15,
+   "prev_close": 51.21,
+   "change_pct": 1.836,
+   "as_of": "2026-11-27",
    "spark": [
-    49.42,
     48.34,
     49.9,
     50.17,
-    51.21
+    51.21,
+    52.15
    ],
    "stale": false,
-   "fetched_at": "2026-11-26T21:45:10Z"
+   "fetched_at": "2026-11-27T21:29:10Z"
   },
   "XLRE": {
    "symbol": "XLRE",
    "name": "State Street Real Estate Select",
-   "price": 43.86,
-   "prev_close": 43.46,
-   "change_pct": 0.92,
-   "as_of": "2026-11-25",
+   "price": 44.14,
+   "prev_close": 43.86,
+   "change_pct": 0.638,
+   "as_of": "2026-11-27",
    "spark": [
-    42.88,
     42.46,
     42.9,
     43.46,
-    43.86
+    43.86,
+    44.14
    ],
    "stale": false,
-   "fetched_at": "2026-11-26T21:45:10Z"
+   "fetched_at": "2026-11-27T21:29:10Z"
   },
   "XLK": {
    "symbol": "XLK",
    "name": "State Street Technology Select ",
-   "price": 155.79,
-   "prev_close": 157.09,
-   "change_pct": -0.828,
-   "as_of": "2026-11-25",
+   "price": 160.15,
+   "prev_close": 155.79,
+   "change_pct": 2.799,
+   "as_of": "2026-11-27",
    "spark": [
-    160.69,
     149.01,
     162.38,
     157.09,
-    155.79
+    155.79,
+    160.15
    ],
    "stale": false,
-   "fetched_at": "2026-11-26T21:45:11Z"
+   "fetched_at": "2026-11-27T21:29:11Z"
   },
   "XLU": {
    "symbol": "XLU",
    "name": "State Street Utilities Select S",
-   "price": 43.61,
-   "prev_close": 43.4,
-   "change_pct": 0.484,
-   "as_of": "2026-11-25",
+   "price": 43.73,
+   "prev_close": 43.61,
+   "change_pct": 0.275,
+   "as_of": "2026-11-27",
    "spark": [
-    43.01,
     42.69,
     43.32,
     43.4,
-    43.61
+    43.61,
+    43.73
    ],
    "stale": false,
-   "fetched_at": "2026-11-26T21:45:11Z"
+   "fetched_at": "2026-11-27T21:29:11Z"
   },
   "^VIX": {
    "symbol": "^VIX",
    "name": "CBOE Volatility Index",
-   "price": 26.8,
-   "prev_close": 28.29,
-   "change_pct": -5.267,
-   "as_of": "2026-11-26",
+   "price": 23.81,
+   "prev_close": 26.8,
+   "change_pct": -11.157,
+   "as_of": "2026-11-27",
    "spark": [
-    35.89,
     26.62,
     26.36,
     28.29,
-    26.8
+    26.8,
+    23.81
    ],
    "stale": false,
-   "fetched_at": "2026-11-26T21:45:11Z"
+   "fetched_at": "2026-11-27T21:29:12Z"
   },
   "GC=F": {
    "symbol": "GC=F",
    "name": "Gold Dec 26",
-   "price": 3593.3999,
+   "price": 3668.5,
    "prev_close": 3535.8,
-   "change_pct": 1.629,
-   "as_of": "2026-11-26",
+   "change_pct": 3.753,
+   "as_of": "2026-11-27",
    "spark": [
     3515.3999,
     3651.3999,
     3561.8999,
     3535.8,
-    3593.3999
+    3668.5
    ],
    "stale": false,
-   "fetched_at": "2026-11-26T21:45:12Z"
+   "fetched_at": "2026-11-27T21:29:12Z"
   },
   "XRT": {
    "symbol": "XRT",
    "name": "State Street SPDR S&P Retail ET",
-   "price": 89.66,
-   "prev_close": 89.7,
-   "change_pct": -0.045,
-   "as_of": "2026-11-25",
+   "price": 90.69,
+   "prev_close": 89.66,
+   "change_pct": 1.149,
+   "as_of": "2026-11-27",
    "spark": [
-    87.74,
     86.49,
     87.66,
     89.7,
-    89.66
+    89.66,
+    90.69
    ],
    "stale": false,
-   "fetched_at": "2026-11-26T21:45:12Z"
+   "fetched_at": "2026-11-27T21:29:12Z"
   }
  },
  "ratio": {
-  "value": 1.2729,
-  "as_of": "2026-11-25",
-  "base_date": "2026-10-26",
-  "month_change_pct": -2.01,
+  "value": 1.2945,
+  "as_of": "2026-11-27",
+  "base_date": "2026-10-28",
+  "month_change_pct": -2.53,
   "mood": "Defensive",
   "stale": false,
-  "fetched_at": "2026-11-26T21:45:12Z"
+  "fetched_at": "2026-11-27T21:29:13Z"
  },
  "fred": {
   "DGS2": {
    "series": "DGS2",
-   "value": 4.63,
-   "obs_date": "2026-11-24",
+   "value": 4.61,
+   "obs_date": "2026-11-25",
    "prior_value": 4.63,
-   "prior_date": "2026-11-23",
+   "prior_date": "2026-11-24",
    "released": null,
    "spark": [
-    4.8,
     4.76,
     4.63,
     4.63,
-    4.63
+    4.63,
+    4.61
    ],
    "stale": false,
-   "fetched_at": "2026-11-26T21:45:13Z"
+   "fetched_at": "2026-11-27T21:29:13Z"
   },
   "DGS10": {
    "series": "DGS10",
-   "value": 4.91,
-   "obs_date": "2026-11-24",
-   "prior_value": 4.92,
-   "prior_date": "2026-11-23",
+   "value": 4.85,
+   "obs_date": "2026-11-25",
+   "prior_value": 4.91,
+   "prior_date": "2026-11-24",
    "released": null,
    "spark": [
-    5.07,
     5.04,
     4.92,
     4.92,
-    4.91
+    4.91,
+    4.85
    ],
    "stale": false,
-   "fetched_at": "2026-11-26T21:45:13Z"
+   "fetched_at": "2026-11-27T21:29:13Z"
   },
   "DFF": {
    "series": "DFF",
    "value": 3.88,
-   "obs_date": "2026-11-24",
+   "obs_date": "2026-11-26",
    "prior_value": 3.88,
-   "prior_date": "2026-11-23",
+   "prior_date": "2026-11-25",
    "released": null,
    "spark": [
     3.88,
@@ -333,7 +333,7 @@
     3.88
    ],
    "stale": false,
-   "fetched_at": "2026-11-26T21:45:13Z"
+   "fetched_at": "2026-11-27T21:29:14Z"
   },
   "MORTGAGE30US": {
    "series": "MORTGAGE30US",
@@ -350,7 +350,7 @@
     7.21
    ],
    "stale": false,
-   "fetched_at": "2026-11-26T21:45:14Z"
+   "fetched_at": "2026-11-27T21:29:14Z"
   },
   "UMCSENT": {
    "series": "UMCSENT",
@@ -367,7 +367,7 @@
     48.0
    ],
    "stale": false,
-   "fetched_at": "2026-11-26T21:45:15Z"
+   "fetched_at": "2026-11-27T21:29:15Z"
   },
   "RSAFS": {
    "series": "RSAFS",
@@ -386,7 +386,7 @@
    "mom_pct": 0.21,
    "prior_mom_pct": 0.83,
    "stale": false,
-   "fetched_at": "2026-11-26T21:45:16Z"
+   "fetched_at": "2026-11-27T21:29:16Z"
   },
   "UNRATE": {
    "series": "UNRATE",
@@ -403,7 +403,7 @@
     4.1
    ],
    "stale": false,
-   "fetched_at": "2026-11-26T21:45:16Z"
+   "fetched_at": "2026-11-27T21:29:18Z"
   },
   "PSAVERT": {
    "series": "PSAVERT",
@@ -420,7 +420,7 @@
     4.1
    ],
    "stale": false,
-   "fetched_at": "2026-11-26T21:45:17Z"
+   "fetched_at": "2026-11-27T21:29:19Z"
   },
   "GASREGW": {
    "series": "GASREGW",
@@ -437,7 +437,7 @@
     3.642
    ],
    "stale": false,
-   "fetched_at": "2026-11-26T21:45:17Z"
+   "fetched_at": "2026-11-27T21:29:19Z"
   },
   "DRCCLACBS": {
    "series": "DRCCLACBS",
@@ -454,7 +454,7 @@
     2.85
    ],
    "stale": false,
-   "fetched_at": "2026-11-26T21:45:18Z"
+   "fetched_at": "2026-11-27T21:29:21Z"
   }
  }
 }
