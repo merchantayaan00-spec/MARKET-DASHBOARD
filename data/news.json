@@ -1,66 +1,66 @@
 {
- "updated": "2026-11-27T21:29:27Z",
+ "updated": "2026-12-03T21:05:13Z",
  "headlines": {
   "source": "WSJ / MarketWatch RSS",
   "items": [
    {
-    "title": "Tech Stocks Jump as Investors Take a Break From AI Jitters",
-    "link": "https://www.wsj.com/finance/stocks/stocks-poised-to-end-week-strong-as-investors-take-break-from-ai-jitters-ce6b2846?mod=rss_markets_main",
-    "published": "2026-11-27T21:16:00Z",
+    "title": "U.S. Stocks Mixed as Bitcoin Slides on Worries AI Could Crack Crypto",
+    "link": "https://www.wsj.com/finance/stocks/stock-futures-mixed-as-investors-await-huang-testimony-86de63a3?mod=rss_markets_main",
+    "published": "2026-12-03T19:34:00Z",
     "source": "WSJ"
    },
    {
-    "title": "Treasury Yields Gain As U.S. Equities Rally",
-    "link": "https://www.wsj.com/finance/investing/short-term-jgb-yields-rise-on-elevated-tokyo-inflation-data-713a900b?mod=rss_markets_main",
-    "published": "2026-11-27T21:10:00Z",
+    "title": "How Well Did You Follow the Stock Market This Year? Take Our Quiz",
+    "link": "https://www.wsj.com/finance/stocks/stock-market-2026-quiz-f3ac090e?mod=rss_markets_main",
+    "published": "2026-12-03T19:00:00Z",
     "source": "WSJ"
    },
    {
-    "title": "Private-Equity Firms Have a Surprising New Source for Debt: the Nordic Bond Market",
-    "link": "https://www.wsj.com/finance/investing/private-equity-firms-have-a-surprising-new-source-for-debt-the-nordic-bond-market-24163a71?mod=rss_markets_main",
-    "published": "2026-11-27T15:30:00Z",
+    "title": "TD Bank Dividend Lifted as Quarterly Earnings Climb",
+    "link": "https://www.wsj.com/finance/banking/td-bank-dividend-lifted-as-quarterly-earnings-climb-c392663b?mod=rss_markets_main",
+    "published": "2026-12-03T18:10:00Z",
     "source": "WSJ"
    },
    {
-    "title": "Stock Futures Jump as AI Trade Set for Rebound",
-    "link": "https://www.wsj.com/finance/stocks/stock-futures-jump-as-ai-trade-set-for-rebound-98318fc0?mod=rss_markets_main",
-    "published": "2026-11-27T13:46:00Z",
+    "title": "Royal Bank of Canada Raises Dividend as Profit Rises, Capital Remains Strong",
+    "link": "https://www.wsj.com/finance/banking/royal-bank-of-canada-raises-dividend-as-profit-rises-capital-remains-strong-2d7bbf3a?mod=rss_markets_main",
+    "published": "2026-12-03T12:47:00Z",
     "source": "WSJ"
    },
    {
-    "title": "Swiss Bourse to Launch IPO Academy in Bid to Encourage European Listings",
-    "link": "https://www.wsj.com/finance/swiss-bourse-to-launch-ipo-academy-in-bid-to-encourage-european-listings-d98da166?mod=rss_markets_main",
-    "published": "2026-11-27T13:03:00Z",
+    "title": "European Stock Indexes All Higher as AI Stocks Rally",
+    "link": "https://www.wsj.com/finance/stocks/nikkei-rises-0-3-led-by-ai-related-stocks-7dfcf8fc?mod=rss_markets_main",
+    "published": "2026-12-03T08:27:00Z",
     "source": "WSJ"
    }
   ],
   "stale": false,
-  "fetched_at": "2026-11-27T21:29:27Z"
+  "fetched_at": "2026-12-03T21:05:13Z"
  },
  "deals": {
   "mccormick-unilever-foods": {
    "items": [
     {
-     "title": "Is McCormick (MKC) Closer To Closing Its $65 Billion Food Deal?",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOHNuVWhaei14UU9BYTB2bm1zVWF2WDhFRkVoRS1HSU0xdHhzTFZIZ3JxbjBsVUYzcFBWTUxCa2thcXMzWDlSekVDN3hFZkFTTXcyaGY5aG9zZUFBaDhnakxDc21VVkhvTXhxYVdJZ3ZzQ09FV3ZGRHhYdWdabWszX2NxRFRhS2pLcjE3NzFpbFc3VjR1MWlueEpOUnctT0FYNUJ6UDJ5U1BRZEJfYlFEbk52SjVkdjJVZWpTWkUtQmhmT2M4Qm5oNmo5V2JlMGoyeEFV0gHYAUFVX3lxTE02T1hBX0hrNzlnV0hiNndwNU9UekkzSHpfTXkycG5PWkJXV3dKbHEyZE9LdFRkZUxfOHVqSW5DQ2p6S1RBN3lyaGpMZGpwR09qUHROamNYMkphX0tLeTR2RnA4WnVwNWJHLTM0SHBDM0FpWWIwbXFvY3Y3dFVFTnNOdnNUT0FURE1SYlFuM0ZYcjJ2U0dzWjlpMnRueGw5anQ2WTRCZG5KVnVzSHhibkpiOERDVWlHYVB1QkN2TzBlUFZCRE10MEFvV0lxYXZ1WWdDQ3cyWWZRSg?oc=5",
-     "published": "2026-11-27T15:14:44Z",
-     "source": "Simply Wall St"
+     "title": "McCormick offers Colman’s sale to keep its Unilever deal on track",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaFhQSVVuTTFSYU5sNk5EMXEzaWVUYzRYOUg3UkZmYTVud1ZDZGFCMkhTcGZYaW9YQmxBbTlvTnotRFRnRDF1UzhRUHBCeTczNkd0REp6dlZCeUlrMEdFRUFFcWlMYWFwVDFCVWZKemVMS3dHNlRpZDZoQ0llMUljc1B1TXJORFBWcW9HMV9KV1ctUGNiN29CUUdzdw?oc=5",
+     "published": "2026-12-02T11:15:47Z",
+     "source": "FoodChain Magazine"
     },
     {
-     "title": "McCormick offers to sell Colman’s in bid to secure Unilever merger approval",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT0k2M0JLWHZ3NUNwbEFmcWl2RjNiaWh1V0d2SjVsZ0taaUhlUkxfclBpVWk3VVpBSDM3eWx6Y3U1Z19JazNNR1kzbGd6ZTlmMU1QMHFqNG41bFBRVFNNWWJYS1NySGwyc3h5X2txQVZFU0FNYnlxZF95WlZ5a19FOWVqcl94bW5UNDNPSVVMQzFKX1RsSlU2cTRfZWNMeFFjTFlTYVc5dkljcmc1SzJIeVRwX0ZzOXZCSXlF?oc=5",
-     "published": "2026-11-26T05:06:33Z",
-     "source": "Grocery Gazette"
+     "title": "Unilever Indonesia Sells Foods Unit To McCormick For IDR20.5t",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaUkwdXFXOUh4QTY5b1hhQ3ltazBVcXYyNFpiSk9FRGNqMFRHTTl5ZFpycHh5a1I1OVpTRjRsVWNmRWpNR1MyWE5ReWtZNTA0SEJvN1RKZDhEY0I5aXdINE1NUHV2U0txUzlicS1RQWJrTF84NUhNWjBwV1VSY0h2QjQwalNFcXhFSGxKOTB3?oc=5",
+     "published": "2026-12-02T06:45:31Z",
+     "source": "Retail News Asia"
     },
     {
-     "title": "Unilever Nigeria Announces Proposed Transfer of Foods Business",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMHppLVlodUpONXNOVnQ4dXJKTzNNNlRBNmNfUUhMdG56VFdBZnBZcWVVZWFibzhOVzdVS2VXbndrb1JVamhULWFoUWdYVmgtNU9kWnJpMTE0R0t6NlBzSC14TGF6UGxkWGVzWm8zWTkwamVCdUctc3hQOWhsY3ZtMFNkRkJYRHQzcXFlMDdKdGcxel9rQzZTZzF5bloyZjFqWjdlcg?oc=5",
-     "published": "2026-11-25T23:51:21Z",
-     "source": "THISDAYLIVE"
+     "title": "Unilever Nigeria Plc Plans to Divest its Food Business to McCormick & Company – Meristem",
+     "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQdDF1NE56T3hyTUxqR25Ed05lOU9Galh3bm9ZWUMzMzZuejYwWnlkNjBLZDJXUnJ1MVpXMFBDWUxOMDhiSkppNGxmd0pCMXpXeXljNTRXX1hsU3h1ZlA1bmlqeEpkVUhqTkg2c1ppOHY0ZmFtQndtbHllY3d5X2NFcUdQTjFPanFMamd6dnVHMWFrZ1pNcndabk1ERFNrWkNPN2FOVURjRXYtRU5QMFBzc0JVdDhkUWpNakRsakVZYWlQbnpnZjBRTXpEdDdyWHhLMXl5Y29jS3RqNG5xYjc3T0hUNld5S245Vi1BSnh2dXlFTUJGb2xEelo0NHhxcWt3T0YyczN5Nk5BMzBQZWlmZmh6WFM?oc=5",
+     "published": "2026-12-02T06:36:53Z",
+     "source": "Proshare"
     }
    ],
    "stale": false,
-   "fetched_at": "2026-11-27T21:29:27Z"
+   "fetched_at": "2026-12-03T21:05:13Z"
   },
   "bain-gong-cha": {
    "items": [
@@ -71,20 +71,20 @@
      "source": "PEI Private Equity"
     },
     {
-     "title": "Partners Group exits Gong Cha investment after Bain Capital buyout of bubble tea brand",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTnZmR3RaZ0gwc0x5cDNEUHJRSkI1RG1XblE5eTk2a0VQS0NhcXgxenc2ZFM1UHA1RDQ1anIxaEZETG8teDBXUHF0dVI1djZxRnBobjVLYlM1MW50UTVHUFZTMFE4cXdOeGgwZWpHb2c2QldxT08tUXRJOXc0TjFfeTZtUExKZW9xWlRZNUVVS3JSWC1RdUhEZFJYMmV6am5CRE5ZSQ?oc=5",
-     "published": "2026-08-24T07:00:00Z",
-     "source": "The Straits Times"
+     "title": "Gong Cha looks to further global growth as profits rise",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMFNLN0R4U2pjb3RfQmRwREVmU3R0UWVZVWJvNkJNV1RRWHNoZmNNOTZYMmFZVDNSSnNyQmMtbElzRXo0bEtCVVVGazFVQXBWSW91OTE3eGRyNEdzeVFoRkd1RE8xd3JSUmg3VUhIT1B5YWYzZ2l2NmplMmJrN3hUR2kwbGZsRTA3d3hYWERWVjZnRFNicy1wRGNiejlWRmNzTy01aFZ2eDM2Zw?oc=5",
+     "published": "2026-10-09T07:00:00Z",
+     "source": "MCA Insight"
     },
     {
-     "title": "Partners Group exits Gong Cha investment after Bain buyout of bubble tea brand",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNWtsWXZZV0xpV0xXSWd4dnR0Y2l5RHpvVnBxYk9OVWNaejE5T2VUSlpJT2VPYU12dVB1QUZhTW1CWnBIbzE1bmZMQnJTclFpYldrUTlOZ0JPeE9ld2FPNFBOLUNJQ09QRzNFVjIxaGtaQXlBRlZaVUVxejljdktnYXBYa2VZV2g1Vkwtc3c1MVdlZlp2bXdlT3YteTZjMDhOczZiMVdwWWZ6cDBxbXlTY1J4ZGJtaFFuNmo4RGxjbzN3UVpS?oc=5",
-     "published": "2026-08-24T07:00:00Z",
-     "source": "The Business Times"
+     "title": "129. Gong Cha | Top-400-2026",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQXhFS3lIOENzZGxuNmI3WGp0bE15M2FvS05Yc1hPUjkwV3p5WW1ra29CUEhZZnhrN2RYYTJQTElCUUx2QkYtU19aMmdLdzg3UkhmdmNKVmpTQWZiakJLOVJYNTh5dndoSjJ4SUI0TnUxSS1XMDdTbm84ZDRiWUlQanZrOWg2TDhzZUFjWElqcUpOLVNSbGE2STM2ZGFSblJSMmNNNXhpS3JJZw?oc=5",
+     "published": "2026-09-30T07:00:00Z",
+     "source": "franchisetimes.com"
     }
    ],
    "stale": false,
-   "fetched_at": "2026-11-27T21:29:28Z"
+   "fetched_at": "2026-12-03T21:05:13Z"
   }
  }
 }
