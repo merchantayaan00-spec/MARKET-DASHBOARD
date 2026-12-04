@@ -1,8 +1,14 @@
 {
- "updated": "2026-12-04T21:02:22Z",
+ "updated": "2026-12-04T21:35:02Z",
  "headlines": {
   "source": "WSJ / MarketWatch RSS",
   "items": [
+   {
+    "title": "U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh",
+    "link": "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-openai-revenue-nvidia-controversy-weigh-b16be6b6?mod=rss_markets_main",
+    "published": "2026-12-04T21:27:00Z",
+    "source": "WSJ"
+   },
    {
     "title": "U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss",
     "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-decline-as-stock-markets-remain-jittery-employment-data-awaited-67afecc1?mod=rss_markets_main",
@@ -26,16 +32,10 @@
     "link": "https://www.wsj.com/finance/investing/nyse-and-nasdaq-are-about-to-open-overnight-its-only-the-beginning-f739d8e1?mod=rss_markets_main",
     "published": "2026-12-04T17:02:00Z",
     "source": "WSJ"
-   },
-   {
-    "title": "Blockbuster IPOs Threaten to Flood the Market With Stock",
-    "link": "https://www.wsj.com/finance/stocks/blockbuster-ipos-threaten-to-flood-the-market-with-stock-62d78330?mod=rss_markets_main",
-    "published": "2026-12-04T10:30:00Z",
-    "source": "WSJ"
    }
   ],
   "stale": false,
-  "fetched_at": "2026-12-04T21:02:22Z"
+  "fetched_at": "2026-12-04T21:35:02Z"
  },
  "deals": {
   "mccormick-unilever-foods": {
@@ -60,7 +60,7 @@
     }
    ],
    "stale": false,
-   "fetched_at": "2026-12-04T21:02:22Z"
+   "fetched_at": "2026-12-04T21:35:03Z"
   },
   "bain-gong-cha": {
    "items": [
@@ -84,7 +84,7 @@
     }
    ],
    "stale": false,
-   "fetched_at": "2026-12-04T21:02:22Z"
+   "fetched_at": "2026-12-04T21:35:03Z"
   }
  }
 }
