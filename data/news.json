@@ -1,45 +1,51 @@
 {
- "updated": "2026-12-03T21:05:13Z",
+ "updated": "2026-12-04T21:02:22Z",
  "headlines": {
   "source": "WSJ / MarketWatch RSS",
   "items": [
    {
-    "title": "U.S. Stocks Mixed as Bitcoin Slides on Worries AI Could Crack Crypto",
-    "link": "https://www.wsj.com/finance/stocks/stock-futures-mixed-as-investors-await-huang-testimony-86de63a3?mod=rss_markets_main",
-    "published": "2026-12-03T19:34:00Z",
+    "title": "U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss",
+    "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-decline-as-stock-markets-remain-jittery-employment-data-awaited-67afecc1?mod=rss_markets_main",
+    "published": "2026-12-04T19:45:00Z",
     "source": "WSJ"
    },
    {
-    "title": "How Well Did You Follow the Stock Market This Year? Take Our Quiz",
-    "link": "https://www.wsj.com/finance/stocks/stock-market-2026-quiz-f3ac090e?mod=rss_markets_main",
-    "published": "2026-12-03T19:00:00Z",
+    "title": "Nvidia Shares Lead Renewed Slide in Tech Shares",
+    "link": "https://www.wsj.com/finance/stocks/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns-fe673505?mod=rss_markets_main",
+    "published": "2026-12-04T19:41:00Z",
     "source": "WSJ"
    },
    {
-    "title": "TD Bank Dividend Lifted as Quarterly Earnings Climb",
-    "link": "https://www.wsj.com/finance/banking/td-bank-dividend-lifted-as-quarterly-earnings-climb-c392663b?mod=rss_markets_main",
-    "published": "2026-12-03T18:10:00Z",
+    "title": "Brokerage Promising Access to Hot IPO Shares Was a $4 Billion Fraud, SEC Says",
+    "link": "https://www.wsj.com/finance/stocks/brokerage-promising-access-to-hot-ipo-shares-was-a-4-billion-fraud-sec-says-4fc1ab04?mod=rss_markets_main",
+    "published": "2026-12-04T18:58:00Z",
     "source": "WSJ"
    },
    {
-    "title": "Royal Bank of Canada Raises Dividend as Profit Rises, Capital Remains Strong",
-    "link": "https://www.wsj.com/finance/banking/royal-bank-of-canada-raises-dividend-as-profit-rises-capital-remains-strong-2d7bbf3a?mod=rss_markets_main",
-    "published": "2026-12-03T12:47:00Z",
+    "title": "NYSE and Nasdaq Are About to Open Overnight. It’s Only the Beginning.",
+    "link": "https://www.wsj.com/finance/investing/nyse-and-nasdaq-are-about-to-open-overnight-its-only-the-beginning-f739d8e1?mod=rss_markets_main",
+    "published": "2026-12-04T17:02:00Z",
     "source": "WSJ"
    },
    {
-    "title": "European Stock Indexes All Higher as AI Stocks Rally",
-    "link": "https://www.wsj.com/finance/stocks/nikkei-rises-0-3-led-by-ai-related-stocks-7dfcf8fc?mod=rss_markets_main",
-    "published": "2026-12-03T08:27:00Z",
+    "title": "Blockbuster IPOs Threaten to Flood the Market With Stock",
+    "link": "https://www.wsj.com/finance/stocks/blockbuster-ipos-threaten-to-flood-the-market-with-stock-62d78330?mod=rss_markets_main",
+    "published": "2026-12-04T10:30:00Z",
     "source": "WSJ"
    }
   ],
   "stale": false,
-  "fetched_at": "2026-12-03T21:05:13Z"
+  "fetched_at": "2026-12-04T21:02:22Z"
  },
  "deals": {
   "mccormick-unilever-foods": {
    "items": [
+    {
+     "title": "Unilever accelerates transformation while Brussels analyzes deal with McCormick.",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNWtxQVRvN3JVZ050RDdQak5JQ0ZHcXNWVGhtZEd1aFdqS2NSbnZHX3RyMUdXa2VRSHlMaUMwa3FPMlVqT3ZwOURzemhWM01aNnBRVDNwOTdZYW1HNFdYNm1fXzJEYlk0VURCR21obUw3WVBqOE0yYkNUdW54VG56ZUZDX0I?oc=5",
+     "published": "2026-12-04T00:06:07Z",
+     "source": "Grande Consumo"
+    },
     {
      "title": "McCormick offers Colman’s sale to keep its Unilever deal on track",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaFhQSVVuTTFSYU5sNk5EMXEzaWVUYzRYOUg3UkZmYTVud1ZDZGFCMkhTcGZYaW9YQmxBbTlvTnotRFRnRDF1UzhRUHBCeTczNkd0REp6dlZCeUlrMEdFRUFFcWlMYWFwVDFCVWZKemVMS3dHNlRpZDZoQ0llMUljc1B1TXJORFBWcW9HMV9KV1ctUGNiN29CUUdzdw?oc=5",
@@ -51,16 +57,10 @@
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaUkwdXFXOUh4QTY5b1hhQ3ltazBVcXYyNFpiSk9FRGNqMFRHTTl5ZFpycHh5a1I1OVpTRjRsVWNmRWpNR1MyWE5ReWtZNTA0SEJvN1RKZDhEY0I5aXdINE1NUHV2U0txUzlicS1RQWJrTF84NUhNWjBwV1VSY0h2QjQwalNFcXhFSGxKOTB3?oc=5",
      "published": "2026-12-02T06:45:31Z",
      "source": "Retail News Asia"
-    },
-    {
-     "title": "Unilever Nigeria Plc Plans to Divest its Food Business to McCormick & Company – Meristem",
-     "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQdDF1NE56T3hyTUxqR25Ed05lOU9Galh3bm9ZWUMzMzZuejYwWnlkNjBLZDJXUnJ1MVpXMFBDWUxOMDhiSkppNGxmd0pCMXpXeXljNTRXX1hsU3h1ZlA1bmlqeEpkVUhqTkg2c1ppOHY0ZmFtQndtbHllY3d5X2NFcUdQTjFPanFMamd6dnVHMWFrZ1pNcndabk1ERFNrWkNPN2FOVURjRXYtRU5QMFBzc0JVdDhkUWpNakRsakVZYWlQbnpnZjBRTXpEdDdyWHhLMXl5Y29jS3RqNG5xYjc3T0hUNld5S245Vi1BSnh2dXlFTUJGb2xEelo0NHhxcWt3T0YyczN5Nk5BMzBQZWlmZmh6WFM?oc=5",
-     "published": "2026-12-02T06:36:53Z",
-     "source": "Proshare"
     }
    ],
    "stale": false,
-   "fetched_at": "2026-12-03T21:05:13Z"
+   "fetched_at": "2026-12-04T21:02:22Z"
   },
   "bain-gong-cha": {
    "items": [
@@ -84,7 +84,7 @@
     }
    ],
    "stale": false,
-   "fetched_at": "2026-12-03T21:05:13Z"
+   "fetched_at": "2026-12-04T21:02:22Z"
   }
  }
 }
